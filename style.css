@@ -1,0 +1,54 @@
+body{
+    background-color: #DFA58A;
+    font-family: cursive;
+    text-align: center;
+    background-image: url(imagen.4.jpg);
+
+  
+}
+.contenedor{
+    width: 1700px;
+    height: 200px;
+    background-color: #0A583E;
+    justify-items: center;
+    box-shadow: 5px 5px 5px rgba(3, 5, 7, 2.5);
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    
+  
+    
+}
+ .contenedor #nombre {
+  font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 100px;
+  text-shadow:2px 2px 4px rgba(2, 5, 4, 1.5) ;
+  color: aliceblue;
+}
+
+
+.contenedor #apellido{
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  color: aliceblue;
+  margin-top: -60px;
+}
+p{
+  font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  font-size: 40px;
+  color: aliceblue;
+}
+
+
+
+ 
+
+
+    
+
